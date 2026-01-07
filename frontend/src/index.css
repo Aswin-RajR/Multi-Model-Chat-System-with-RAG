@@ -1,0 +1,97 @@
+:root {
+  /* Burgundy & Beige Color Palette */
+  --color-dark-burgundy: #561C24;
+  --color-burgundy: #6D2932;
+  --color-burgundy-hover: #7D2F3A;
+  --color-beige: #C7B7A3;
+  --color-light-beige: #E8D8C4;
+  --color-beige-hover: #D4C4B0;
+
+  /* Background Colors */
+  --bg-primary: #F0E6D6;
+  --bg-secondary: #E8D8C4;
+  --bg-tertiary: #D4C4B0;
+  --bg-sidebar: linear-gradient(180deg, var(--color-dark-burgundy) 0%, #4A161C 100%);
+  --bg-hover: rgba(109, 41, 50, 0.1);
+  --bg-active: rgba(109, 41, 50, 0.15);
+  --bg-input: #ffffff;
+
+  /* Text Colors */
+  --text-primary: var(--color-dark-burgundy);
+  --text-secondary: #8B6F5C;
+  --text-tertiary: rgba(86, 28, 36, 0.6);
+  --text-light: var(--color-light-beige);
+
+  /* Accent Colors */
+  --accent-primary: var(--color-burgundy);
+  --accent-primary-hover: var(--color-burgundy-hover);
+  --accent-secondary: #8B6F5C;
+
+  /* Border Colors */
+  --border-color: rgba(109, 41, 50, 0.2);
+  --border-hover: rgba(109, 41, 50, 0.3);
+  --border-light: rgba(86, 28, 36, 0.1);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(86, 28, 36, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(86, 28, 36, 0.1), 0 2px 4px -1px rgba(86, 28, 36, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(86, 28, 36, 0.1), 0 4px 6px -2px rgba(86, 28, 36, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(86, 28, 36, 0.1), 0 10px 10px -5px rgba(86, 28, 36, 0.04);
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, var(--color-light-beige) 0%, var(--bg-primary) 100%);
+  color: var(--text-primary);
+  height: 100vh;
+  overflow: hidden;
+  line-height: 1.6;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+}
+
+code {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-burgundy);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-burgundy-hover);
+}
